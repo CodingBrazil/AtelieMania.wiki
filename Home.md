@@ -1,2 +1,2 @@
-* 
-[x]
+- [ ] Banner Home
+- [ ] Apresentação de serviços
